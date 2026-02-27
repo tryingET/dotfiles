@@ -18,8 +18,8 @@
 
 [user]
 #  signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAFUsbgmeh8V7OWRIoddDl7RwbJCK/+GUeyuDrVwwjAt
-	email = lightningRalf@proton.me
-	name = lightningRalf
+	email = tryinget@users.noreply.github.com
+	name = tryinget
 	
 [gpg]
   format = ssh
@@ -121,8 +121,8 @@
     # Logging
     recent = for-each-ref --count=10 --sort=-committerdate refs/heads/ --format="%(refname:short)"
 	overview = log --all --since='2 weeks' --oneline --no-merges
-	today = log --since='midnight' --all --no-merges --oneline --author=lightningralf@skiff.com
-	yesterday = log --since='yesterday.midnight' --until='midnight' --all --no-merges --oneline --author=lightningralf@skiff.com
+	today = log --since='midnight' --all --no-merges --oneline --author=tryinget
+	yesterday = log --since='yesterday.midnight' --until='midnight' --all --no-merges --oneline --author=tryinget
 	graph = log --graph --all --decorate --stat --date=iso
 	visual-log = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
 
