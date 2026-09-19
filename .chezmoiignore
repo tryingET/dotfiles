@@ -1,0 +1,4 @@
+.distribution.json
+{{ if not (or (env "TERMUX_VERSION") (contains "/com.termux/" (env "PREFIX"))) }}
+**
+{{ end }}

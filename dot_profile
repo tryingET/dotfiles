@@ -1,0 +1,12 @@
+# POSIX login environment; local overlay is explicitly operator-owned.
+if [ -z "${TERMUX_VERSION-}" ]; then
+    case ${PREFIX-} in */com.termux/*) ;; *) return 0 ;; esac
+fi
+if [ -f "$HOME/.bashrc.d/05-termux.sh" ] && [ -r "$HOME/.bashrc.d/05-termux.sh" ]; then
+    # shellcheck source=/dev/null
+    . "$HOME/.bashrc.d/05-termux.sh"
+fi
+if [ -f "$HOME/.profile.local" ] && [ -r "$HOME/.profile.local" ]; then
+    # shellcheck source=/dev/null
+    . "$HOME/.profile.local"
+fi

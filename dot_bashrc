@@ -1,0 +1,18 @@
+# Only selected managed modules; no glob options or inherited paths changed.
+if [[ -z ${TERMUX_VERSION-} && ${PREFIX-} != */com.termux/* ]]; then
+    return 0
+fi
+# Evaluate tool initialization at shell scope, not within a loader function.
+for _termux_module in 05-termux.sh 05-safety-aliases.sh 10-aliases.sh \
+    12-helpers.sh 15-fzf.sh 20-starship.sh 25-inputrc.sh \
+    30-zoxide.sh 40-atuin.sh functions/ezal.sh; do
+    if [[ -f $HOME/.bashrc.d/$_termux_module && -r $HOME/.bashrc.d/$_termux_module ]]; then
+        # shellcheck source=/dev/null
+        . "$HOME/.bashrc.d/$_termux_module"
+    fi
+done
+unset _termux_module
+if [[ -f $HOME/.bashrc.local && -r $HOME/.bashrc.local ]]; then
+    # shellcheck source=/dev/null
+    . "$HOME/.bashrc.local"
+fi

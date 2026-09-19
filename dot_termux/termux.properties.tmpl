@@ -1,0 +1,9 @@
+# Termux preferences; reload settings separately after an approved apply.
+extra-keys = [['ESC','/','-','HOME','UP','END','SCROLL','PGUP'], \
+              ['TAB','CTRL','ALT','LEFT','DOWN','RIGHT','PGDN']]
+
+use-black-ui = true
+terminal-cursor-style = bar
+terminal-cursor-blink-rate = 500
+bell-character = vibrate
+default-working-directory = {{ .chezmoi.homeDir }}/projects

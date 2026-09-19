@@ -1,0 +1,3 @@
+# Local-only preferences; account and history state are not managed.
+auto_sync = false
+update_check = false
